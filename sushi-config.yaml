@@ -9,14 +9,14 @@
 
 id: hl7.fhir.be.patient-care
 canonical: https://www.ehealth.fgov.be/standards/fhir/patient-care
-url: https://www.ehealth.fgov.be/standards/fhir/patient-care
+#url: https://www.ehealth.fgov.be/standards/fhir/patient-care
 name: BePatientCare
 title: "HL7 Belgium Patient Care"
 description: Belgian Patient care profiles
 status: active
 license: CC0-1.0
-date: 2025-09-26
-version: 1.1.0
+date: 2026-12-11
+version: 1.2.0
 releaseLabel: R4
 
 # Although fhirVersions is 0..* in the ImplementationGuide resource
@@ -134,8 +134,8 @@ pages:
     title: IG Home Page
   guidance.md:
     title: Guidance
-  changes.xml:
-  downloads.xml:
+  changes.md:
+  downloads.md:
     title: Downloads
 
 # The ImplementationGuide resource defines several other properties
@@ -162,9 +162,9 @@ pages:
 menu:
   Home: index.html
   Guidance: guidance.html
-  Artifacts:
-    Logical Models: artifacts.html#structures-logical-models
-    Profiles: artifacts.html#structures-resource-profiles
+  Artifacts: artifacts.html
+    #Logical Models: artifacts.html#structures-logical-models
+    #Profiles: artifacts.html
     #Data Types: artifacts.html#structures-data-type-profiles
     #Extensions: artifacts.html#structures-extension-definitions
     #Value Sets: artifacts.html#terminology-value-sets
@@ -191,6 +191,11 @@ parameters:
   apply-publisher: true
   apply-version: true
   path-history: https://www.ehealth.fgov.be/standards/fhir/patient-care/history.html
+  path-expansion-params: ../../Parameters-terminology-expansion.json
+  auto-oid-root: 2.16.840.1.113883.4.642.40.200.12
+  excludettl: true
+  globals-in-artifacts: true
+  term-params-in-artifacts: true
 
 
 # The FSHOnly flag indicates if only FSH resources should be exported.
@@ -203,6 +208,6 @@ FSHOnly: false
 #applyExtensionMetadataToRoot: false
 
 dependencies:
-  hl7.fhir.be.core: 2.1.2
+  hl7.fhir.be.core: 2.2.0
 
 
