@@ -208,6 +208,6 @@ FSHOnly: false
 #applyExtensionMetadataToRoot: false
 
 dependencies:
-  hl7.fhir.be.core: 2.2.0
+  hl7.fhir.be.core: 2.3.0
 
 
