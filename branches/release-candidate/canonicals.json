@@ -1,0 +1,88 @@
+[{
+  "id" : "hl7.fhir.be.patient-care",
+  "type" : "ImplementationGuide",
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/ImplementationGuide/hl7.fhir.be.patient-care",
+  "version" : "1.2.0",
+  "name" : "BePatientCare",
+  "oids" : ["2.16.840.1.113883.4.642.40.200.12"]
+},
+{
+  "id" : "BeModelCarePlan",
+  "type" : "StructureDefinition",
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/StructureDefinition/BeModelCarePlan",
+  "version" : "1.2.0",
+  "name" : "BeModelCarePlan",
+  "oids" : ["2.16.840.1.113883.4.642.40.200.12.42.1"]
+},
+{
+  "id" : "BeModelCareTeam",
+  "type" : "StructureDefinition",
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/StructureDefinition/BeModelCareTeam",
+  "version" : "1.2.0",
+  "name" : "BeModelCareTeam",
+  "oids" : ["2.16.840.1.113883.4.642.40.200.12.42.2"]
+},
+{
+  "id" : "BeModelGoal",
+  "type" : "StructureDefinition",
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/StructureDefinition/BeModelGoal",
+  "version" : "1.2.0",
+  "name" : "BeModelGoal",
+  "oids" : ["2.16.840.1.113883.4.642.40.200.12.42.3"]
+},
+{
+  "id" : "BeModelTask",
+  "type" : "StructureDefinition",
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/StructureDefinition/BeModelTask",
+  "version" : "1.2.0",
+  "name" : "BeModelTask",
+  "oids" : ["2.16.840.1.113883.4.642.40.200.12.42.4"]
+},
+{
+  "id" : "be-care-plan",
+  "type" : "StructureDefinition",
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/StructureDefinition/be-care-plan",
+  "version" : "1.2.0",
+  "name" : "BeCarePlan",
+  "oids" : ["2.16.840.1.113883.4.642.40.200.12.42.5"]
+},
+{
+  "id" : "be-careteam",
+  "type" : "StructureDefinition",
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/StructureDefinition/be-careteam",
+  "version" : "1.2.0",
+  "name" : "BeCareTeam",
+  "oids" : ["2.16.840.1.113883.4.642.40.200.12.42.6"]
+},
+{
+  "id" : "be-ext-careset-created",
+  "type" : "StructureDefinition",
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/StructureDefinition/be-ext-careset-created",
+  "version" : "1.2.0",
+  "name" : "BeCareSetCreated",
+  "oids" : ["2.16.840.1.113883.4.642.40.200.12.42.7"]
+},
+{
+  "id" : "be-ext-careset-recorded-date",
+  "type" : "StructureDefinition",
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/StructureDefinition/be-ext-careset-recorded-date",
+  "version" : "1.2.0",
+  "name" : "BeCareSetRecordedDate",
+  "oids" : ["2.16.840.1.113883.4.642.40.200.12.42.8"]
+},
+{
+  "id" : "be-goal",
+  "type" : "StructureDefinition",
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/StructureDefinition/be-goal",
+  "version" : "1.2.0",
+  "name" : "BeGoal",
+  "oids" : ["2.16.840.1.113883.4.642.40.200.12.42.9"]
+},
+{
+  "id" : "be-task",
+  "type" : "StructureDefinition",
+  "url" : "https://www.ehealth.fgov.be/standards/fhir/patient-care/StructureDefinition/be-task",
+  "version" : "1.2.0",
+  "name" : "BeTask",
+  "oids" : ["2.16.840.1.113883.4.642.40.200.12.42.10"]
+}]

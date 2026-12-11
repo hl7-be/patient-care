@@ -1,0 +1,9 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "c6a2dfe6-7ed2-4ebb-97cd-0ba490e68e45-17",
+  "url" : "http://hl7.org/fhir/comparison/ValueSet/c6a2dfe6-7ed2-4ebb-97cd-0ba490e68e45-17",
+  "name" : "UnionOrganizationTypeAndOrganizationType",
+  "title" : "Union of Organization type And Organization type",
+  "status" : "draft",
+  "date" : "2026-12-11T11:29:55+00:00"
+}
